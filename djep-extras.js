@@ -244,44 +244,54 @@
       email: "anthony@thetonypre.com",
       instagram: "thetonypre"
     },
-    // Home "Add to your night" menu: every add-on in DJEP > Add Ons, exact
-    // names and prices (checked 2026-10-28). price: null shows "Ask me"
-    // ($0 in DJEP because the price depends on the event).
+    // Home "Add to your night" menu. Mirrors thetonypre.com/packages-and-pricing/
+    // (names, sizes and prices synced 2026-12-16; the website page is the price
+    // source). match = the DJEP add-on name, so an item already on the client's
+    // fee sheet is hidden. price: null shows "Ask me"; per adds "/hr" etc.
     addons: [
-      { cat: "Special effects", name: "Dancing on a Cloud", price: 500, note: "A low cloud rolls across the floor for your first dance" },
-      { cat: "Special effects", name: "Cold Sparkler Fountains", price: 500, note: "Indoor-safe sparks for entrances and the last dance" },
-      { cat: "Special effects", name: "CO2 Stationary Jets", price: 500, note: "Big cryo blasts right on the drop" },
-      { cat: "Special effects", name: "CO2 Handheld Cannon", match: "CO2 Handheld Canon", price: 400, note: "I fire it into the crowd at peak moments" },
+      { cat: "Music and sound", name: "Ceremony Sound", match: "Ceremony & Prelude Music", price: 400, note: "Separate sound and wireless mics for your officiant, vows and processional" },
+      { cat: "Music and sound", name: "Ceremony Microphone Only", price: 250, note: "Wireless mics for your officiant and vows, through the venue sound" },
+      { cat: "Music and sound", name: "Extra 30 Minutes of Cocktail", price: 150, per: "/30 min", note: "More music and hosting, with a speaker in your cocktail area" },
+      { cat: "Music and sound", name: "Extra Hour of Reception", price: 500, per: "/hr", note: "Keep the dance floor packed another hour" },
+      { cat: "Music and sound", name: "Wireless Zone Speaker", price: 250, per: "each", note: "Extra sound for a second room, patio or lounge" },
+      { cat: "Music and sound", name: "Large Venue Sound Upgrade", price: null, note: "More speakers and subwoofer power for big rooms" },
       { cat: "Lighting", name: "Wireless Color Uplighting (20 Fixtures)", price: 900, note: "Wash the room in your colors" },
       { cat: "Lighting", name: "Wireless Color Uplighting (30 Fixtures)", price: 1200, note: "Full-room color for larger spaces" },
-      { cat: "Lighting", name: "Intelligent Moving Head (2 Fixtures)", price: 750, note: "Club-style moving lights over the dance floor" },
-      { cat: "Lighting", name: "Intelligent Moving Head (4 Fixtures)", price: 1250, note: "The full club light show" },
       { cat: "Lighting", name: "LED Dance Floor 360 Tubes (4 Fixtures)", price: 300, note: "Glowing light tubes framing the floor" },
       { cat: "Lighting", name: "LED Dance Floor 360 Tubes (8 Fixtures)", price: 500, note: "A full ring of light tubes around the floor" },
-      { cat: "Lighting", name: "Dance Floor Wash", price: 250, note: "A color wash over the whole dance floor" },
-      { cat: "Lighting", name: "Lighting Programming", price: 250, note: "Lights cued to your big moments and songs" },
-      { cat: "Lighting", name: "Motion Graphic Monogram", price: 350, note: "Your initials, animated in light" },
-      { cat: "Photo booths", name: "Premium Open Air Photobooth", price: 1250, note: "Studio-quality photos, unlimited sessions" },
-      { cat: "Photo booths", name: "Deluxe Social Booth", price: 750, note: "Instant shareable photos and boomerangs" },
-      { cat: "Photo booths", name: "A.I. Generation Photobooth", price: 1500, note: "AI-styled portraits your guests will talk about" },
-      { cat: "Music and sound", name: "Ceremony & Prelude Music", price: null, note: "Sound, mics and music for your ceremony" },
-      { cat: "Music and sound", name: "Ceremony Microphone Only", price: 250, note: "A mic for your officiant and readers" },
-      { cat: "Music and sound", name: "Satellite Speaker for Cocktail", price: 150, note: "Music for a separate cocktail space" },
-      { cat: "Music and sound", name: "Wireless Zone Speaker", price: 250, note: "Extra sound wherever guests gather" },
-      { cat: "Music and sound", name: "Audio Guest Book", price: null, note: "Voice messages from your guests to keep forever" }
+      { cat: "Lighting", name: "Intelligent Moving Head (2 Fixtures)", price: 750, note: "Club-style moving lights over the dance floor" },
+      { cat: "Lighting", name: "Intelligent Moving Head (4 Fixtures)", price: 1250, note: "The full club light show" },
+      { cat: "Lighting", name: "Motion Graphic Monogram", price: 350, note: "Your names or initials projected in light" },
+      { cat: "Special effects", name: "Dancing on a Cloud", price: 500, note: "A low cloud rolls across the floor for your first dance" },
+      { cat: "Special effects", name: "Cold Sparkler Fountains", price: 750, note: "Two indoor-safe spark fountains for entrances and the send-off" },
+      { cat: "Special effects", name: "CO2 Handheld Cannon (1 Cannon)", match: "CO2 Handheld Canon", price: 350, note: "I fire it into the crowd at peak moments" },
+      { cat: "Special effects", name: "CO2 Handheld Cannons (2 Cannons)", price: 600, note: "Double the blasts on the biggest drops" },
+      { cat: "Special effects", name: "CO2 Stationary Jets (2 Jets)", match: "CO2 Stationary Jets", price: 850, note: "Tall CO2 columns timed to the biggest songs" },
+      { cat: "Special effects", name: "CO2 Stationary Jets (4 Jets)", price: 1600, note: "The full CO2 show around the dance floor" },
+      { cat: "Live musicians", name: "Saxophonist (Cocktail Hour)", price: 650, note: "Live sax over my sets during cocktail hour" },
+      { cat: "Live musicians", name: "Saxophonist (4-Hour Reception)", price: 1200, note: "Live sax for cocktail hour and the dance floor" },
+      { cat: "Live musicians", name: "Percussionist", price: 1200, note: "Live drums layered on top of the mix" },
+      { cat: "Live musicians", name: "Electric Violinist (Cocktail Hour)", price: 650, note: "Modern hits and classics on electric violin" },
+      { cat: "Live musicians", name: "Electric Violinist (4-Hour Reception)", price: 1200, note: "From cocktail hour to the dance floor" },
+      { cat: "Live musicians", name: "Sinatra Singer (30-Min Dinner Set)", price: 800, note: "The Sinatra classics, live during dinner" },
+      { cat: "Live musicians", name: "Sinatra Singer (1-Hr Cocktail Hour)", price: 1000, note: "A crooner for your whole cocktail hour" },
+      { cat: "Guest experiences", name: "Photo Booth", match: "Premium Open Air Photobooth", price: 1000, note: "Open-air booth with props, unlimited prints and digital delivery" },
+      { cat: "Guest experiences", name: "AI Photo Booth", match: "A.I. Generation Photobooth", price: 1500, note: "AI-styled portraits your guests will talk about" },
+      { cat: "Guest experiences", name: "Photo Booth Overtime", price: 250, per: "/hr", note: "Keep the booth open longer" },
+      { cat: "Guest experiences", name: "Audio Guest Book", price: 150, note: "Voice messages from your guests to keep forever" }
     ],
     // "Suggested services" shown first (Tony 2026-10-28); "See all" opens the full menu.
     // family = the DJEP add-ons it covers; hidden once any of them is booked.
     suggested: [
       { name: "Wireless Color Uplighting", price: 900, note: "Wash the room in your colors", family: ["Wireless Color Uplighting (20 Fixtures)", "Wireless Color Uplighting (30 Fixtures)"] },
       { name: "Intelligent Moving Heads", price: 750, note: "Club-style moving lights over the dance floor", family: ["Intelligent Moving Head (2 Fixtures)", "Intelligent Moving Head (4 Fixtures)"] },
-      { name: "CO2 Handheld Cannon", price: 400, note: "I fire it into the crowd at peak moments", family: ["CO2 Handheld Canon"] },
+      { name: "CO2 Handheld Cannon", price: 350, note: "I fire it into the crowd at peak moments", family: ["CO2 Handheld Canon"] },
       { name: "Dancing on a Cloud", price: 500, note: "A low cloud rolls across the floor for your first dance", family: ["Dancing on a Cloud"] },
-      { name: "Cold Sparkler Fountains", price: 500, note: "Indoor-safe sparks for entrances and the last dance", family: ["Cold Sparkler Fountains"] },
-      { name: "Photo Booth", price: 750, note: "Open air, social or A.I. booths", family: ["Deluxe Social Booth", "Premium Open Air Photobooth", "A.I. Generation Photobooth"] },
+      { name: "Cold Sparkler Fountains", price: 750, note: "Two indoor-safe spark fountains for entrances and the send-off", family: ["Cold Sparkler Fountains"] },
+      { name: "Photo Booth", price: 1000, note: "Classic or AI photo booth", family: ["Deluxe Social Booth", "Premium Open Air Photobooth", "A.I. Generation Photobooth"] },
       // backups, used only when one of the six above is already booked
-      { name: "CO2 Stationary Jets", price: 500, note: "Big cryo blasts right on the drop", family: ["CO2 Stationary Jets"] },
-      { name: "Motion Graphic Monogram", price: 350, note: "Your initials, animated in light", family: ["Motion Graphic Monogram"] }
+      { name: "CO2 Stationary Jets", price: 850, note: "Tall CO2 columns timed to the biggest songs", family: ["CO2 Stationary Jets"] },
+      { name: "Motion Graphic Monogram", price: 350, note: "Your names or initials projected in light", family: ["Motion Graphic Monogram"] }
     ],
     suggestedCount: 6,
     addonDeadlineDays: 30, // matches the 30-day services deadline email
@@ -802,7 +812,7 @@
     var sugg = TP.suggested.filter(function (g) { return !g.family.some(function (f) { return have[key(f)]; }); }).slice(0, TP.suggestedCount);
     var deadline = addDays(info.date, -TP.addonDeadlineDays);
     var closed = todayStart() > deadline;
-    var priceTxt = function (a) { return a.price == null ? "Ask me" : (a.from ? "From " : "") + money(a.price); };
+    var priceTxt = function (a) { return a.price == null ? "Ask me" : (a.from ? "From " : "") + money(a.price) + (a.per ? (a.per.charAt(0) === "/" ? "" : " ") + a.per : ""); };
     return '<section class="tp-enh' + (sugg.length ? "" : " tp-enh--all") + '" aria-label="Your enhancements" data-event="' + esc(info.name || "") + '">' +
       '<div class="tp-enh__head"><div><p class="tp-kicker">Your enhancements</p><h3 class="tp-enh__title">Turn the night <em>up.</em></h3></div>' +
       '<p class="tp-enh__note">' + (closed ? "The add-on deadline has passed, but message me and I'll see what I can do." :
