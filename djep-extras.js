@@ -246,13 +246,13 @@
     },
     // Home "Add to your night" menu. Mirrors thetonypre.com/packages-and-pricing/
     // (names, sizes and prices synced 2026-12-16; the website page is the price
-    // source). match = the DJEP add-on name, so an item already on the client's
+    // source; DJEP add-on catalog matched to it 2026-12-17). match = the DJEP add-on name, so an item already on the client's
     // fee sheet is hidden. price: null shows "Ask me"; per adds "/hr" etc.
     addons: [
       { cat: "Music and sound", name: "Ceremony Sound", match: "Ceremony & Prelude Music", price: 400, note: "Separate sound and wireless mics for your officiant, vows and processional" },
       { cat: "Music and sound", name: "Ceremony Microphone Only", price: 250, note: "Wireless mics for your officiant and vows, through the venue sound" },
       { cat: "Music and sound", name: "Extra 30 Minutes of Cocktail", price: 150, per: "/30 min", note: "More music and hosting, with a speaker in your cocktail area" },
-      { cat: "Music and sound", name: "Extra Hour of Reception", price: 500, per: "/hr", note: "Keep the dance floor packed another hour" },
+      { cat: "Music and sound", name: "Extra Hour of Reception", match: "Reception Overtime (Per Hour)", price: 500, per: "/hr", note: "Keep the dance floor packed another hour" },
       { cat: "Music and sound", name: "Wireless Zone Speaker", price: 250, per: "each", note: "Extra sound for a second room, patio or lounge" },
       { cat: "Music and sound", name: "Large Venue Sound Upgrade", price: null, note: "More speakers and subwoofer power for big rooms" },
       { cat: "Lighting", name: "Wireless Color Uplighting (20 Fixtures)", price: 900, note: "Wash the room in your colors" },
@@ -264,20 +264,20 @@
       { cat: "Lighting", name: "Motion Graphic Monogram", price: 350, note: "Your names or initials projected in light" },
       { cat: "Special effects", name: "Dancing on a Cloud", price: 500, note: "A low cloud rolls across the floor for your first dance" },
       { cat: "Special effects", name: "Cold Sparkler Fountains", price: 750, note: "Two indoor-safe spark fountains for entrances and the send-off" },
-      { cat: "Special effects", name: "CO2 Handheld Cannon (1 Cannon)", match: "CO2 Handheld Canon", price: 350, note: "I fire it into the crowd at peak moments" },
+      { cat: "Special effects", name: "CO2 Handheld Cannon (1 Cannon)", price: 350, note: "I fire it into the crowd at peak moments" },
       { cat: "Special effects", name: "CO2 Handheld Cannons (2 Cannons)", price: 600, note: "Double the blasts on the biggest drops" },
-      { cat: "Special effects", name: "CO2 Stationary Jets (2 Jets)", match: "CO2 Stationary Jets", price: 850, note: "Tall CO2 columns timed to the biggest songs" },
+      { cat: "Special effects", name: "CO2 Stationary Jets (2 Jets)", price: 850, note: "Tall CO2 columns timed to the biggest songs" },
       { cat: "Special effects", name: "CO2 Stationary Jets (4 Jets)", price: 1600, note: "The full CO2 show around the dance floor" },
       { cat: "Live musicians", name: "Saxophonist (Cocktail Hour)", price: 650, note: "Live sax over my sets during cocktail hour" },
       { cat: "Live musicians", name: "Saxophonist (4-Hour Reception)", price: 1200, note: "Live sax for cocktail hour and the dance floor" },
-      { cat: "Live musicians", name: "Percussionist", price: 1200, note: "Live drums layered on top of the mix" },
+      { cat: "Live musicians", name: "Percussionist", match: "Percussionist (4-Hour Reception)", price: 1200, note: "Live drums layered on top of the mix" },
       { cat: "Live musicians", name: "Electric Violinist (Cocktail Hour)", price: 650, note: "Modern hits and classics on electric violin" },
       { cat: "Live musicians", name: "Electric Violinist (4-Hour Reception)", price: 1200, note: "From cocktail hour to the dance floor" },
       { cat: "Live musicians", name: "Sinatra Singer (30-Min Dinner Set)", price: 800, note: "The Sinatra classics, live during dinner" },
-      { cat: "Live musicians", name: "Sinatra Singer (1-Hr Cocktail Hour)", price: 1000, note: "A crooner for your whole cocktail hour" },
+      { cat: "Live musicians", name: "Sinatra Singer (1-Hr Cocktail Hour)", match: "Sinatra Singer (1-Hour Cocktail Hour)", price: 1000, note: "A crooner for your whole cocktail hour" },
       { cat: "Guest experiences", name: "Photo Booth", match: "Premium Open Air Photobooth", price: 1000, note: "Open-air booth with props, unlimited prints and digital delivery" },
       { cat: "Guest experiences", name: "AI Photo Booth", match: "A.I. Generation Photobooth", price: 1500, note: "AI-styled portraits your guests will talk about" },
-      { cat: "Guest experiences", name: "Photo Booth Overtime", price: 250, per: "/hr", note: "Keep the booth open longer" },
+      { cat: "Guest experiences", name: "Photo Booth Overtime", match: "Photobooth Overtime (Per Hour)", price: 250, per: "/hr", note: "Keep the booth open longer" },
       { cat: "Guest experiences", name: "Audio Guest Book", price: 150, note: "Voice messages from your guests to keep forever" }
     ],
     // "Suggested services" shown first (Tony 2026-10-28); "See all" opens the full menu.
@@ -285,12 +285,12 @@
     suggested: [
       { name: "Wireless Color Uplighting", price: 900, note: "Wash the room in your colors", family: ["Wireless Color Uplighting (20 Fixtures)", "Wireless Color Uplighting (30 Fixtures)"] },
       { name: "Intelligent Moving Heads", price: 750, note: "Club-style moving lights over the dance floor", family: ["Intelligent Moving Head (2 Fixtures)", "Intelligent Moving Head (4 Fixtures)"] },
-      { name: "CO2 Handheld Cannon", price: 350, note: "I fire it into the crowd at peak moments", family: ["CO2 Handheld Canon"] },
+      { name: "CO2 Handheld Cannon", price: 350, note: "I fire it into the crowd at peak moments", family: ["CO2 Handheld Canon", "CO2 Handheld Cannon (1 Cannon)", "CO2 Handheld Cannons (2 Cannons)"] },
       { name: "Dancing on a Cloud", price: 500, note: "A low cloud rolls across the floor for your first dance", family: ["Dancing on a Cloud"] },
       { name: "Cold Sparkler Fountains", price: 750, note: "Two indoor-safe spark fountains for entrances and the send-off", family: ["Cold Sparkler Fountains"] },
       { name: "Photo Booth", price: 1000, note: "Classic or AI photo booth", family: ["Deluxe Social Booth", "Premium Open Air Photobooth", "A.I. Generation Photobooth"] },
       // backups, used only when one of the six above is already booked
-      { name: "CO2 Stationary Jets", price: 850, note: "Tall CO2 columns timed to the biggest songs", family: ["CO2 Stationary Jets"] },
+      { name: "CO2 Stationary Jets", price: 850, note: "Tall CO2 columns timed to the biggest songs", family: ["CO2 Stationary Jets", "CO2 Stationary Jets (2 Jets)", "CO2 Stationary Jets (4 Jets)"] },
       { name: "Motion Graphic Monogram", price: 350, note: "Your names or initials projected in light", family: ["Motion Graphic Monogram"] }
     ],
     suggestedCount: 6,
